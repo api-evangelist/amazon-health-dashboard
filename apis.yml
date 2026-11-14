@@ -1,9 +1,13 @@
 aid: amazon-health-dashboard
+
 name: Amazon Health Dashboard
-description: AWS Health Dashboard provides ongoing visibility into the status of your AWS services, and
-  alerts and remediation guidance when AWS is experiencing events that may affect your operations. It
-  delivers personalized information about events that might affect your specific AWS resources and accounts.
+
+description: AWS Health Dashboard provides ongoing visibility into the status of your AWS services, and alerts and remediation guidance when AWS
+  is experiencing events that may affect your operations. It delivers personalized information about events that might affect your specific AWS
+  resources and accounts.
+
 type: Index
+
 deliveryModel:
   model: saas
   open_source: false
@@ -16,6 +20,7 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 accessModel:
   pricing: paid
   onboarding: unknown
@@ -28,9 +33,10 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-health-dashboard.png
+
 tags:
 - Amazon Web Services
 - Health Monitoring
@@ -39,53 +45,73 @@ tags:
 tags_raw:
 - AWS
 - Health Monitoring
+- Notification
+- Service Status
+
+tags_raw:
+- AWS
+- Health Monitoring
 - Notifications
 - Operations
 - Service Status
+
 url: https://raw.githubusercontent.com/api-evangelist/amazon-health-dashboard/refs/heads/main/apis.yml
+
 created: '2026-03-16'
+
 modified: '2026-09-16'
+
 specificationVersion: '0.23'
-apis:
-- aid: amazon-health-dashboard:amazon-health-dashboard-aws-health-apis-and-notifications-api
-  name: Amazon Health Dashboard AWS Health APIs And Notifications API
-  description: >-
-    The AWS Health APIs And Notifications API from Amazon Health Dashboard — 13 operation(s) for aws health
-    apis and notifications.
-  humanURL: https://aws.amazon.com/health/
-  baseURL: https://health.us-east-1.amazonaws.com
-  tags:
-  - AWS Health APIs And Notifications
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-health-dashboard-aws-health-apis-and-notifications-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/health/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/health/latest/ug/getting-started-api.html
-  - type: Pricing
-    url: https://aws.amazon.com/premiumsupport/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/health/latest/APIReference/Welcome.html
-  - type: Authentication
-    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
-  - type: JSONSchema
-    url: json-schema/health-event-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-health-dashboard-context.jsonld
-- aid: amazon-health-dashboard:amazon-health-dashboard-operations-api
-  name: Amazon Health Dashboard Health Dashboard Operations API
-  description: >-
-    The Health Dashboard Operations API from Amazon Health Dashboard — 2 operation(s) for health dashboard
-    operations.
-  humanURL: https://aws.amazon.com/health/
-  baseURL: https://health.us-east-1.amazonaws.com
-  tags:
-  - Health Dashboard Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-health-dashboard-operations-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
 common:
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
+- type: Spectral
+  url: rules/amazon-health-dashboard-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-health-dashboard-rules.yml
+- type: Spectral
+  url: rules/amazon-health-dashboard-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-health-dashboard-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-health-dashboard-data-model.yml
+- type: CLI
+  url: cli/amazon-health-dashboard-cli.yml
+- type: Conventions
+  url: conventions/amazon-health-dashboard-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-health-dashboard-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-health-dashboard-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-health-dashboard-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-health-dashboard-security.txt
+- type: WellKnown
+  url: well-known/amazon-health-dashboard-well-known.yml
+- type: Hosts
+  url: hosts/amazon-health-dashboard-hosts.yml
+- type: Vendors
+  url: vendors/amazon-health-dashboard-vendors.yml
+- type: SDKs
+  url: packages/amazon-health-dashboard-packages.yml
+- type: Packages
+  url: packages/amazon-health-dashboard-packages.yml
+- type: SignUp
+  url: https://signin.aws.amazon.com/signup?request_type=builderId
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: TrustCenter
+  url: security/amazon-health-dashboard-trust-center.yml
 - type: Plans
   url: plans/amazon-health-dashboard-plans-pricing.yml
 - type: RateLimits
@@ -133,19 +159,15 @@ common:
 - type: Features
   data:
   - name: Personalized Health Notifications
-    description: Receive alerts specifically tailored to the AWS services and resources you use in your
-      accounts.
+    description: Receive alerts specifically tailored to the AWS services and resources you use in your accounts.
   - name: Proactive Event Notifications
-    description: Get advance notice of AWS planned maintenance, deprecations, and service changes before
-      they occur.
+    description: Get advance notice of AWS planned maintenance, deprecations, and service changes before they occur.
   - name: Remediation Guidance
     description: Each health event includes specific guidance on what actions to take to minimize impact.
   - name: Organization-Wide Visibility
-    description: View health events across all accounts in an AWS Organization from a single management
-      account.
+    description: View health events across all accounts in an AWS Organization from a single management account.
   - name: Affected Resource Identification
-    description: Identify exactly which of your specific EC2 instances, RDS databases, or other resources
-      are impacted.
+    description: Identify exactly which of your specific EC2 instances, RDS databases, or other resources are impacted.
   - name: Event History
     description: Access up to 90 days of event history for your account.
 - type: UseCases
@@ -170,8 +192,64 @@ common:
     description: Create CloudWatch alarms based on health event metrics.
   - name: AWS Chatbot
     description: Receive health notifications in Slack or Chime via AWS Chatbot.
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+- type: UsageTerms
+  url: terms/amazon-health-dashboard-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-health-dashboard-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/amazon-health-dashboard-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-health-dashboard-ai-preferences.yml
+
+apis:
+- aid: amazon-health-dashboard:amazon-health-dashboard-aws-health-apis-and-notifications-api
+  name: Amazon Health Dashboard AWS Health APIs And Notifications API
+  description: The AWS Health APIs And Notifications API from Amazon Health Dashboard — 13 operation(s) for aws health apis and notifications.
+  humanURL: https://aws.amazon.com/health/
+  baseURL: https://health.us-east-1.amazonaws.com
+  tags:
+  - AWS Health APIs And Notifications
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-health-dashboard-aws-health-apis-and-notifications-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/health/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/health/latest/ug/getting-started-api.html
+  - type: Pricing
+    url: https://aws.amazon.com/premiumsupport/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/health/latest/APIReference/Welcome.html
+  - type: Authentication
+    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
+  - type: JSONSchema
+    url: json-schema/health-event-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-health-dashboard-context.jsonld
+- aid: amazon-health-dashboard:amazon-health-dashboard-operations-api
+  name: Amazon Health Dashboard Health Dashboard Operations API
+  description: The Health Dashboard Operations API from Amazon Health Dashboard — 2 operation(s) for health dashboard operations.
+  humanURL: https://aws.amazon.com/health/
+  baseURL: https://health.us-east-1.amazonaws.com
+  tags:
+  - Health Dashboard Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-health-dashboard-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-health-dashboard-describe-service-lifecycle-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-health-dashboard-describe-service-lifecycle-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-health-dashboard-describe-entity-aggregates-for-organization-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-health-dashboard-describe-entity-aggregates-for-organization-response-schema.json
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 4
+  pass: local-v6

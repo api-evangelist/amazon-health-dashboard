@@ -5,8 +5,17 @@ artifacts:
   agentic-access/amazon-health-dashboard-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-health-dashboard-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-health-dashboard-authentication.yml:
     method: derived
+    evidence: declared in the artifact
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-health-dashboard-cli.yml:
+    method: searched
     evidence: declared in the artifact
   ? collections/amazon-health-dashboard-x-amz-target-awshealth-20160804-describeaffectedaccountsfororganization-api.opencollection.json
   : method: unknown
@@ -86,6 +95,21 @@ artifacts:
   ? collections/amazon-health-dashboard-x-amz-target-awshealth-20160804-enablehealthserviceaccessfororganization-api.postman_collection.json
   : method: unknown
     evidence: no authorship recorded
+  conformance/amazon-health-dashboard-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-health-dashboard-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-model/amazon-health-dashboard-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-health-dashboard-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-health-dashboard-problem-types.yml:
+    method: searched
+    evidence: declared in the artifact
   examples/health-account-id-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -389,6 +413,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-health-dashboard-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -396,6 +423,18 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-ld/amazon-health-dashboard-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-health-dashboard-describe-entity-aggregates-for-organization-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-health-dashboard-describe-entity-aggregates-for-organization-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-health-dashboard-describe-service-lifecycle-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-health-dashboard-describe-service-lifecycle-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/health-account-id-schema.json:
@@ -995,7 +1034,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1064,16 +1103,30 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-health-dashboard-openapi.yaml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-health-dashboard-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-health-dashboard-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-health-dashboard-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-health-dashboard-aws-health-apis-and-notifications-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-health-dashboard-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-health-dashboard-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-health-dashboard-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-health-dashboard-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -1116,10 +1169,16 @@ artifacts:
   ? postman/amazon-health-dashboard-x-amz-target-awshealth-20160804-enablehealthserviceaccessfororganization-api.postman_collection.json
   : method: unknown
     evidence: no authorship recorded
+  privacy/amazon-health-dashboard-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-health-dashboard-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-health-dashboard-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-health-dashboard-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-health-dashboard-spectral-rules.yml:
@@ -1128,6 +1187,9 @@ artifacts:
   security/amazon-health-dashboard-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  security/amazon-health-dashboard-trust-center.yml:
+    method: searched
+    evidence: declared in the artifact
   security/amazon-health-dashboard-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
@@ -1135,8 +1197,27 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/health-2016-08-04.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/health/service/2016-08-04/health-2016-08-04.json
+      (sha256 f7933fbf8a3e, fetched 2026-11-11T21:10:15+00:00)
+  terms/amazon-health-dashboard-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-health-dashboard-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-health-dashboard-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-health-dashboard-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-health-dashboard-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-health-dashboard-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-health-dashboard-well-known.yml:
     method: unknown
     evidence: no authorship recorded
